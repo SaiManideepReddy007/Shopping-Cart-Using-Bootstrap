@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register</title>
+    <style>
+        body{
+            padding: 0;
+            margin: 0;
+        }
+
+      form {
+        padding: 30px;
+        display: grid;
+        gap: 10px;
+        width: 50px;
+      }
+      h1 {
+        color: red;
+        background-color: black;
+        height: 40px;
+      }
+      form {
+        color: rgb(27, 170, 218);
+      }
+
+      footer {
+        font-size: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Register Here!</h1>
+    <div>
+      <form>
+        <label for="21">First Name</label>
+        <input
+          id="21"
+          type="text"
+          placeholder="Enter your First Name"
+          required
+        />
+
+        <label for="31">Last Name</label>
+        <input
+          id="31"
+          type="text"
+          placeholder="Enter your Last Name"
+          required
+        />
+
+        <label for="41">Create Password</label>
+        <input
+          id="41"
+          type="password"
+          placeholder="Enter your password"
+          required
+        />
+
+        <label for="51">Confirm Password</label>
+        <input
+          id="51"
+          type="text"
+          placeholder="Enter your First Name"
+          required
+        />
+        <div>
+          <label>Enter your gender:</label><br />
+          <input type="radio" id="male" name="gender" value="male" />
+          <label for="male">Male</label><br />
+          <input type="radio" id="female" name="gender" value="female" />
+          <label for="female">Female</label><br />
+          <input type="radio" id="other" name="gender" value="other" />
+          <label for="other">Other</label>
+        </div>
+        <div>
+          <button type="Reset">Reset</button>
+          <button type="submit">Submit</button>
+        </div>
+      </form>
+    </div>
+    <br />
+
+    <footer>Already have an account! <a href="login.html">Login</a></footer>
+  </body>
+</html>
